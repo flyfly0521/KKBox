@@ -1,0 +1,41 @@
+{
+  "rows": 2556790,
+  "file": "submission.csv",
+  "sha256": "75328e73d1d7b831fce0671ceac99cd2c920987efe3d3c2771478981e230c6bc",
+  "stage1_sha256": "57e1eeb8784d189aeae6d35d1cc61860a63ea18c56708d7bc060f71f95f4620c",
+  "submitted_by_script": false,
+  "min": 0.0056922772590160394,
+  "max": 0.999931020923228,
+  "stage1_leaderboard": {
+    "private": 0.7903,
+    "public": 0.79199
+  },
+  "test_changes": {
+    "seen_in_train": {
+      "n": 320446,
+      "stage1_mean": 0.5257941310078007,
+      "final_mean": 0.5264946727518764,
+      "absolute_change_mean": 0.007808759813314426
+    },
+    "unseen_in_train": {
+      "n": 2236344,
+      "stage1_mean": 0.4117437887198702,
+      "final_mean": 0.4127217249843314,
+      "absolute_change_mean": 0.007257182031874099
+    },
+    "halves": [
+      {
+        "n": 1278395,
+        "stage1_mean": 0.4322553015276324,
+        "final_mean": 0.43379463874129337,
+        "absolute_change_mean": 0.007395924885158733
+      },
+      {
+        "n": 1278395,
+        "stage1_mean": 0.4198204477876223,
+        "final_mean": 0.4201674506309331,
+        "absolute_change_mean": 0.007256699179411922
+      }
+    ]
+  }
+}

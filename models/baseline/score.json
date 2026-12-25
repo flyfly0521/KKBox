@@ -1,0 +1,18 @@
+{
+  "rows": 2556790,
+  "mean": 0.4246432616120271,
+  "minimum": 0.006303532825162013,
+  "maximum": 0.9999186992645264,
+  "sha256": "96406107e6a1692c4e6b31f10604f1cc02126677bf7d80801b873093939dfb35",
+  "family": "memory",
+  "seeds": [
+    2041,
+    2042,
+    2043
+  ],
+  "submitted": true,
+  "file": "submission.csv",
+  "public_auc": 0.79164,
+  "private_auc": 0.7901,
+  "status": "Complete (after deadline)"
+}

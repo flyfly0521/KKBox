@@ -1,0 +1,78 @@
+{
+  "training": "development block",
+  "folds": 4,
+  "average_folds": true,
+  "stratification": "source_type x 185000 rows",
+  "weights": {
+    "membership": 0.6915402196111691,
+    "pace": 0.16724617844355794,
+    "habits": 0.039064869632558674,
+    "playlists": 0.7697202740724026,
+    "feedback": 0.809756839481698
+  },
+  "branches": {
+    "membership": {
+      "features": 10,
+      "top_by_gain": [
+        "mem_age",
+        "mem_at_end",
+        "mem_last",
+        "mem_term",
+        "mem_last_gap",
+        "mem_tail"
+      ]
+    },
+    "pace": {
+      "features": 27,
+      "top_by_gain": [
+        "pace_count",
+        "pace_prev_gap",
+        "pace_next_gap",
+        "pace_long_density",
+        "pace_short_density",
+        "pace_short_count"
+      ]
+    },
+    "habits": {
+      "features": 16,
+      "top_by_gain": [
+        "habit_density",
+        "habit_size",
+        "habit_slow",
+        "habit_sessions",
+        "habit_fast",
+        "habit_dur"
+      ]
+    },
+    "playlists": {
+      "features": 78,
+      "top_by_gain": [
+        "peer_within",
+        "contrast_future_sim_item",
+        "contrast_future_weighted_item",
+        "contrast_future_visit_item",
+        "contrast_future_artist_visit",
+        "peer_future_artist"
+      ]
+    },
+    "feedback": {
+      "features": 42,
+      "top_by_gain": [
+        "corr_skip",
+        "corr_value",
+        "edge_skip",
+        "edge_entry",
+        "corr_peak",
+        "corr_entry"
+      ]
+    }
+  },
+  "fold_sizes": [
+    368871,
+    368871,
+    368871,
+    368871
+  ],
+  "development_auc": 0.779085526055612,
+  "development_tuning_auc": 0.781018917550502
+}
