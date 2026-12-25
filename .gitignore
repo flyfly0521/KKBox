@@ -2,8 +2,13 @@ __pycache__/
 *.pyc
 .venv/
 .DS_Store
-data/raw/*
-!data/raw/.gitkeep
-data/cache/
-data/work/
+# 原始数据与缓存
+tmp/
+# 重训输出
+repeat/
+
+# 来自 section 6.zip
+data/
 runs/
+.venv*/
+.ruff_cache/

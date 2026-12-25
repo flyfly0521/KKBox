@@ -1,0 +1,10 @@
+{
+  "block": 5,
+  "rows": 2556790,
+  "runs": 621719,
+  "with_memory": 2545677,
+  "mean_slots": 3.724889803229831,
+  "with_distant": 2180253,
+  "bridge": 1173407,
+  "exact_bridge": 857157
+}

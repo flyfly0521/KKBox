@@ -1,0 +1,18 @@
+[
+  "side",
+  "far",
+  "same_source",
+  "local",
+  "row_distance",
+  "song_distance",
+  "artist_count",
+  "genre_share",
+  "language_share",
+  "linked_count",
+  "peak",
+  "mass",
+  "left",
+  "right",
+  "bridge",
+  "exact_bridge"
+]
